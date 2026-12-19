@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0c1014;
+  --bg-elev: #141a21;
+  --panel: #171e27;
+  --line: rgba(232, 214, 186, 0.12);
+  --text: #efe7d8;
+  --muted: #9aa6b2;
+  --copper: #e08a4f;
+  --gold: #e6c36a;
+  --teal: #3ec6b0;
+  --ice: #d7dee6;
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(224, 138, 79, 0.16), transparent 55%),
+    radial-gradient(900px 420px at 90% 0%, rgba(62, 198, 176, 0.12), transparent 50%),
+    var(--bg);
+  color: var(--text);
+  font-family: var(--font-geist-sans), "Segoe UI", sans-serif;
+}
+
+button,
+textarea,
+input,
+select {
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(224, 138, 79, 0.35);
+  border-radius: 999px;
+}
